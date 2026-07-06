@@ -1,0 +1,151 @@
+
+> admission-expertz@0.1.0 lint
+> eslint
+
+
+D:\admission expertz\admissionexpertz\download-images.js
+  1:12  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:14  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  3:22  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+D:\admission expertz\admissionexpertz\src\app\about\AboutPageClient.tsx
+   15:8   warning  'Image' is defined but never used                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+  131:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+D:\admission expertz\admissionexpertz\src\app\contact\ContactPageClient.tsx
+  63:19  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  66:28  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+D:\admission expertz\admissionexpertz\src\app\countries\CountriesPageClient.tsx
+  4:10  warning  'MapPin' is defined but never used  @typescript-eslint/no-unused-vars
+  8:10  warning  'Button' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\admission expertz\admissionexpertz\src\app\knowledge-hub\page.tsx
+  4:10  warning  'Phone' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\admission expertz\admissionexpertz\src\app\services\career-guidance\CareerGuidanceClient.tsx
+    6:14  warning  'Plane' is defined but never used                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+    6:28  warning  'Plus' is defined but never used                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+    6:34  warning  'Minus' is defined but never used                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+    6:41  warning  'Star' is defined but never used                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+    6:47  warning  'Play' is defined but never used                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+  221:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  256:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  271:27  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  359:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  371:21  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  371:35  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+
+D:\admission expertz\admissionexpertz\src\app\universities\components\FeaturedUniversities.tsx
+  6:10  warning  'ArrowRight' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\admission expertz\admissionexpertz\src\app\universities\components\TopDestinations.tsx
+   3:10  warning  'ArrowRight' is defined but never used                           @typescript-eslint/no-unused-vars
+  20:48  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+D:\admission expertz\admissionexpertz\src\app\universities\components\UniversityCategories.tsx
+  2:10  warning  'ArrowRight' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\admission expertz\admissionexpertz\src\components\layout\Footer.tsx
+  2:31  warning  'ArrowRight' is defined but never used  @typescript-eslint/no-unused-vars
+  3:10  warning  'Button' is defined but never used      @typescript-eslint/no-unused-vars
+
+D:\admission expertz\admissionexpertz\src\components\sections\BookCounselling.tsx
+  81:82  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+D:\admission expertz\admissionexpertz\src\components\sections\FAQSection.tsx
+  54:61  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  54:83  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+D:\admission expertz\admissionexpertz\src\components\sections\FeaturedDestinations.tsx
+   86:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\admission expertz\admissionexpertz\src\components\sections\FeaturedDestinations.tsx:86:5
+  84 |   useEffect(() => {
+  85 |     if (!emblaApi) return;
+> 86 |     onSelect();
+     |     ^^^^^^^^ Avoid calling setState() directly within an effect
+  87 |     emblaApi.on("select", onSelect);
+  88 |     emblaApi.on("reInit", onSelect);
+  89 |   }, [emblaApi, onSelect]);  react-hooks/set-state-in-effect
+  188:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @next/next/no-img-element
+
+D:\admission expertz\admissionexpertz\src\components\sections\ServicesBento.tsx
+  4:10  warning  'GraduationCap' is defined but never used  @typescript-eslint/no-unused-vars
+  4:25  warning  'BookOpen' is defined but never used       @typescript-eslint/no-unused-vars
+
+D:\admission expertz\admissionexpertz\src\components\sections\SuccessStories.tsx
+  63:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  78:19  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  78:35  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+
+D:\admission expertz\admissionexpertz\src\components\sections\TestimonialsSlider.tsx
+  153:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+D:\admission expertz\admissionexpertz\src\components\sections\UniversitiesSlider.tsx
+   68:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\admission expertz\admissionexpertz\src\components\sections\UniversitiesSlider.tsx:68:5
+  66 |   useEffect(() => {
+  67 |     if (!emblaApi) return;
+> 68 |     onSelect();
+     |     ^^^^^^^^ Avoid calling setState() directly within an effect
+  69 |     emblaApi.on("select", onSelect);
+  70 |     emblaApi.on("reInit", onSelect);
+  71 |   }, [emblaApi, onSelect]);  react-hooks/set-state-in-effect
+  185:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             @next/next/no-img-element
+
+D:\admission expertz\admissionexpertz\src\components\sections\WhyChooseUs.tsx
+  50:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  80:23  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+
+D:\admission expertz\admissionexpertz\src\components\ui\carousel.tsx
+  98:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\admission expertz\admissionexpertz\src\components\ui\carousel.tsx:98:5
+   96 |   React.useEffect(() => {
+   97 |     if (!api) return
+>  98 |     onSelect(api)
+      |     ^^^^^^^^ Avoid calling setState() directly within an effect
+   99 |     api.on("reInit", onSelect)
+  100 |     api.on("select", onSelect)
+  101 |  react-hooks/set-state-in-effect
+
+D:\admission expertz\admissionexpertz\src\components\ui\image-with-fallback.tsx
+  19:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\admission expertz\admissionexpertz\src\components\ui\image-with-fallback.tsx:19:5
+  17 |
+  18 |   useEffect(() => {
+> 19 |     setError(false);
+     |     ^^^^^^^^ Avoid calling setState() directly within an effect
+  20 |   }, [src]);
+  21 |
+  22 |   return (  react-hooks/set-state-in-effect
+
+✖ 44 problems (19 errors, 25 warnings)
+
