@@ -11,7 +11,7 @@ const destinations = [
   {
     name: "United Kingdom",
     tag: "Most Popular",
-    image: "https://images.unsplash.com/photo-1513635269975-5969336ac1fc?auto=format&fit=crop&q=85&w=1200",
+    image: "/images/uk.png",
     universities: "150+",
     highlight: "Top 5 World-Class Universities",
     popular: true,
@@ -19,7 +19,7 @@ const destinations = [
   {
     name: "Germany",
     tag: "Free Education",
-    image: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&q=85&w=1200",
+    image: "/images/gm.png",
     universities: "400+",
     highlight: "Tuition-Free Programs Available",
     popular: true,
@@ -27,7 +27,7 @@ const destinations = [
   {
     name: "Singapore",
     tag: "Asia's Best",
-    image: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&q=85&w=1200",
+    image: "/images/sp.png",
     universities: "30+",
     highlight: "Top Ranked Asian Institutions",
     popular: false,
@@ -35,7 +35,7 @@ const destinations = [
   {
     name: "Dubai",
     tag: "Tax-Free Hub",
-    image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=85&w=1200",
+    image: "/images/uae.png",
     universities: "60+",
     highlight: "World-Class Business Schools",
     popular: false,
@@ -43,7 +43,7 @@ const destinations = [
   {
     name: "Malaysia",
     tag: "Affordable",
-    image: "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&q=85&w=1200",
+    image: "/images/ml.png",
     universities: "100+",
     highlight: "Quality Education, Affordable Cost",
     popular: false,
@@ -59,8 +59,8 @@ const destinations = [
 ];
 
 export function FeaturedDestinations() {
-  const [emblaRef, emblaApi] = useEmblaCarousel({ 
-    loop: false, 
+  const [emblaRef, emblaApi] = useEmblaCarousel({
+    loop: false,
     align: "start",
     slidesToScroll: 1,
   });
@@ -84,7 +84,7 @@ export function FeaturedDestinations() {
 
   useEffect(() => {
     if (!emblaApi) return;
-    
+
     const timer = setTimeout(() => {
       onSelect();
     }, 0);
@@ -100,16 +100,17 @@ export function FeaturedDestinations() {
   return (
     <section className="py-20 lg:py-24 relative overflow-hidden flex flex-col">
       {/* 1. Visible Premium Background Image */}
-      <div 
-        className="absolute inset-0 z-0"
-        style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=85&w=2000')",
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-          backgroundAttachment: "fixed",
-        }}
-      />
-      
+      <div className="absolute inset-0 z-0">
+        <Image 
+          src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=2000"
+          alt="Global Destinations Background"
+          fill
+          sizes="100vw"
+          style={{ objectFit: "cover", objectPosition: "center 20%" }}
+          quality={80}
+        />
+      </div>
+
       {/* 2. Soft Overlay to blend with Light Theme but KEEP image highly visible */}
       <div className="absolute inset-0 z-0 bg-white/70 backdrop-blur-[6px]" />
 
@@ -117,7 +118,7 @@ export function FeaturedDestinations() {
 
         {/* Compact Header */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-12">
-          
+
           <motion.div
             className="max-w-xl"
             initial={{ opacity: 0, y: 30 }}
@@ -135,7 +136,7 @@ export function FeaturedDestinations() {
               Explore world-class education systems, diverse cultures, and outstanding career opportunities tailored for your success.
             </p>
           </motion.div>
-          
+
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -155,9 +156,9 @@ export function FeaturedDestinations() {
 
         {/* Carousel Area with Side Navigation */}
         <div className="relative group/carousel">
-          
+
           {/* Navigation Arrow Left */}
-          <button 
+          <button
             onClick={scrollPrev}
             disabled={!canScrollPrev}
             className={`hidden md:flex absolute top-1/2 -translate-y-1/2 -left-6 lg:-left-8 z-20 w-14 h-14 rounded-full bg-white/90 backdrop-blur-xl border border-white items-center justify-center text-slate-700 shadow-[0_8px_24px_rgba(8,31,61,0.12)] hover:bg-primary hover:border-primary hover:text-white transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary hover:scale-110 disabled:opacity-0 disabled:pointer-events-none`}
@@ -179,7 +180,7 @@ export function FeaturedDestinations() {
                   className="flex-[0_0_100%] sm:flex-[0_0_50%] lg:flex-[0_0_33.333333%] pl-5 min-w-0"
                 >
                   <Link href={`/countries/${dest.name.toLowerCase().replace(" ", "-")}`} className="block w-full h-full focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary rounded-[2rem]">
-                    <div 
+                    <div
                       className="group relative w-full h-[400px] rounded-[2rem] overflow-hidden cursor-pointer border border-white/80 transition-all duration-500 bg-white"
                       style={{ boxShadow: "0 8px 24px rgba(8,31,61,0.06)" }}
                       onMouseEnter={(e) => {
@@ -205,7 +206,7 @@ export function FeaturedDestinations() {
 
                       {/* Dark Premium Gradient Overlay for Text Readability - Higher opacity for better contrast */}
                       <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/60 to-transparent transition-opacity duration-500 opacity-80 group-hover:opacity-95" />
-                      
+
                       {/* Glassmorphic border glow inside */}
                       <div className="absolute inset-0 border-[2px] border-white/10 rounded-[2rem] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
 
@@ -222,16 +223,16 @@ export function FeaturedDestinations() {
 
                       {/* Content (Locked to bottom with precise padding) */}
                       <div className="absolute bottom-0 left-0 right-0 p-6 flex flex-col justify-end">
-                        
+
                         <div className="flex items-center gap-2 text-white/80 text-[11px] mb-2 font-bold uppercase tracking-wider">
                           <MapPin className="w-3.5 h-3.5 text-primary" />
                           {dest.universities} Partner Universities
                         </div>
-                        
+
                         <h3 className="text-[1.75rem] font-bold text-white mb-1.5 font-heading tracking-tight leading-none group-hover:text-teal-200 transition-colors duration-300">
                           {dest.name}
                         </h3>
-                        
+
                         <p className="text-white/70 text-[14px] font-medium leading-relaxed mb-5 group-hover:text-white/90 transition-colors duration-300 line-clamp-2">
                           {dest.highlight}
                         </p>
@@ -245,7 +246,7 @@ export function FeaturedDestinations() {
                             <ArrowRight className="w-4 h-4 text-white transition-transform duration-300 -rotate-45 group-hover:rotate-0" />
                           </div>
                         </div>
-                        
+
                       </div>
                     </div>
                   </Link>
@@ -255,7 +256,7 @@ export function FeaturedDestinations() {
           </div>
 
           {/* Navigation Arrow Right */}
-          <button 
+          <button
             onClick={scrollNext}
             disabled={!canScrollNext}
             className={`hidden md:flex absolute top-1/2 -translate-y-1/2 -right-6 lg:-right-8 z-20 w-14 h-14 rounded-full bg-white/90 backdrop-blur-xl border border-white items-center justify-center text-slate-700 shadow-[0_8px_24px_rgba(8,31,61,0.12)] hover:bg-primary hover:border-primary hover:text-white transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary hover:scale-110 disabled:opacity-0 disabled:pointer-events-none`}
@@ -268,7 +269,7 @@ export function FeaturedDestinations() {
 
         {/* Mobile Navigation Arrows (Visible only on small screens below the carousel) */}
         <div className="flex md:hidden justify-center gap-4 mt-8">
-          <button 
+          <button
             onClick={scrollPrev}
             disabled={!canScrollPrev}
             className="w-12 h-12 rounded-full border border-slate-200 bg-white shadow-sm flex items-center justify-center text-slate-600 hover:bg-primary hover:border-primary hover:text-white transition-all duration-300 disabled:opacity-50"
@@ -276,7 +277,7 @@ export function FeaturedDestinations() {
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
-          <button 
+          <button
             onClick={scrollNext}
             disabled={!canScrollNext}
             className="w-12 h-12 rounded-full border border-slate-200 bg-white shadow-sm flex items-center justify-center text-slate-600 hover:bg-primary hover:border-primary hover:text-white transition-all duration-300 disabled:opacity-50"

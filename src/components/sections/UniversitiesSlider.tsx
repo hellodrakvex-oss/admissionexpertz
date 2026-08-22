@@ -12,7 +12,7 @@ const universities = [
     name: "University of Oxford",
     country: "United Kingdom",
     ranking: "Top 5 Global",
-    image: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=85&w=1200",
+    image: "/images/uk.png",
     courses: ["Business", "Medicine", "Engineering"],
     flag: "🇬🇧",
   },
@@ -20,7 +20,7 @@ const universities = [
     name: "Technical University of Munich",
     country: "Germany",
     ranking: "Top Engineering",
-    image: "https://images.unsplash.com/photo-1592289146199-52e0beccb795?auto=format&fit=crop&q=85&w=1200",
+    image: "/images/gm.png",
     courses: ["IT", "Engineering", "Science"],
     flag: "🇩🇪",
   },
@@ -28,7 +28,7 @@ const universities = [
     name: "National University of Singapore",
     country: "Singapore",
     ranking: "Top in Asia",
-    image: "https://images.unsplash.com/photo-1558021211-6d1403321394?auto=format&fit=crop&q=85&w=1200",
+    image: "/images/sp.png",
     courses: ["MBA", "Computer Science", "Arts"],
     flag: "🇸🇬",
   },
@@ -36,7 +36,7 @@ const universities = [
     name: "University of Melbourne",
     country: "Australia",
     ranking: "Top 20 Global",
-    image: "https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?auto=format&fit=crop&q=85&w=1200",
+    image: "/images/aus.png",
     courses: ["Management", "Law", "Medicine"],
     flag: "🇦🇺",
   },
@@ -44,7 +44,7 @@ const universities = [
     name: "University of Toronto",
     country: "Canada",
     ranking: "Top Research Hub",
-    image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=85&w=1200",
+    image: "/images/canada.png",
     courses: ["Finance", "Data Science", "Arts"],
     flag: "🇨🇦",
   },
@@ -82,15 +82,16 @@ export function UniversitiesSlider() {
   return (
     <section className="py-24 lg:py-28 relative overflow-hidden">
       {/* Premium Background Image */}
-      <div
-        className="absolute inset-0 z-0"
-        style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&q=85&w=2000')",
-          backgroundSize: "cover",
-          backgroundPosition: "center 40%",
-          backgroundAttachment: "fixed",
-        }}
-      />
+      <div className="absolute inset-0 z-0">
+        <Image 
+          src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&q=80&w=2000"
+          alt="Universities Background"
+          fill
+          sizes="100vw"
+          style={{ objectFit: "cover", objectPosition: "center 40%" }}
+          quality={80}
+        />
+      </div>
 
       {/* Soft Overlay — visible image with light blend */}
       <div

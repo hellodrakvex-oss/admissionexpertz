@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
 const processSteps = [
   { 
@@ -41,14 +42,16 @@ export function ProcessTimeline() {
   return (
     <section className="py-24 lg:py-32 relative overflow-hidden flex flex-col items-center">
       {/* Premium Full-Width Background Image */}
-      <div 
-        className="absolute inset-0 z-0"
-        style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=2500')",
-          backgroundSize: "cover",
-          backgroundPosition: "center 30%",
-        }}
-      />
+      <div className="absolute inset-0 z-0">
+        <Image 
+          src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=2500"
+          alt="Process Timeline Background"
+          fill
+          sizes="100vw"
+          style={{ objectFit: "cover", objectPosition: "center 30%" }}
+          quality={80}
+        />
+      </div>
       {/* Soft Overlay for readability (light theme) */}
       <div className="absolute inset-0 z-0 bg-white/75 backdrop-blur-[2px]" />
 

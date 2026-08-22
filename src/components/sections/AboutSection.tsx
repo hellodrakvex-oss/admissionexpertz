@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Compass, Globe2, FileCheck, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
+import Image from "next/image";
 
 /* ─── tokens ─── */
 const NAVY = "#081321";
@@ -56,7 +57,8 @@ export function AboutSection() {
   return (
     <>
       {/* Google Fonts */}
-      <style dangerouslySetInnerHTML={{ __html: `
+      <style dangerouslySetInnerHTML={{
+        __html: `
         @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
       ` }} />
 
@@ -72,16 +74,18 @@ export function AboutSection() {
         The fixed background creates the premium parallax effect where
         the image stays stationary while content scrolls over it.
       */}
-      <section
-        className="relative w-full"
-        style={{
-          backgroundImage: "url('/images/graduation-hero.png')",
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-          backgroundRepeat: "no-repeat",
-          backgroundAttachment: "fixed",
-        }}
-      >
+      <section className="relative w-full overflow-hidden">
+        {/* Base Background Image */}
+        <div className="absolute inset-0 z-0">
+          <Image 
+            src="/images/graduation-hero.png"
+            alt="Graduation Hero"
+            fill
+            sizes="100vw"
+            style={{ objectFit: "cover", objectPosition: "center" }}
+            quality={80}
+          />
+        </div>
 
         {/* ── OVERLAY LAYER 1: Dark navy gradient left → right ── */}
         <div

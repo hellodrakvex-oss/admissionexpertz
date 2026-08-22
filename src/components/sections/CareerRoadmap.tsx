@@ -31,11 +31,11 @@ export function CareerRoadmap() {
       <div className="absolute inset-0 bg-noise opacity-30 z-0 mix-blend-overlay pointer-events-none" />
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#D4AF37]/5 rounded-full blur-[100px] pointer-events-none -translate-y-1/3 translate-x-1/3" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-slate-400/5 rounded-full blur-[80px] pointer-events-none translate-y-1/3 -translate-x-1/3" />
-      
+
       <div className="container max-w-[1400px] mx-auto px-4 md:px-6 relative z-10">
-        
+
         {/* Section Header */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 15, filter: "blur(10px)" }}
           whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           viewport={{ once: true, margin: "-50px" }}
@@ -53,9 +53,9 @@ export function CareerRoadmap() {
 
         {/* The Split Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 mb-12 items-start">
-          
+
           {/* Left: Featured Editorial Card (Step 01) */}
-          <motion.div 
+          <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-50px" }}
@@ -64,38 +64,35 @@ export function CareerRoadmap() {
           >
             {/* Cinematic Background Image */}
             <div className="absolute inset-0 w-full h-full">
-              <Image 
-                src="/images/career-consultation-family.png" 
-                alt="Career Consultation" 
-                fill 
+              <Image
+                src="/images/career-consultation-family.png"
+                alt="Career Consultation"
+                fill
                 className="object-cover transition-transform duration-1000 group-hover:scale-[1.03]"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>
-            
+
             {/* Dark Navy Overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-[#0A1128] via-[#0A1128]/70 to-transparent transition-opacity duration-700 group-hover:via-[#0A1128]/80" />
-            
+
             {/* Content */}
             <div className="relative z-10 p-6 md:p-8">
               <div className="inline-block px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-[10px] md:text-xs font-semibold uppercase tracking-widest mb-3 w-max">
                 01 • Career Discovery
               </div>
               <h3 className="text-2xl md:text-3xl font-heading font-bold text-white mb-2 leading-tight">
-                Discover your true <br className="hidden sm:block"/> global potential.
+                Discover your true <br className="hidden sm:block" /> global potential.
               </h3>
               <p className="text-slate-300 mb-6 max-w-sm leading-snug text-xs md:text-sm line-clamp-2">
                 Expert psychometric testing and one-on-one professional counseling to align your strengths with international opportunities.
               </p>
-              <Button size="sm" className="w-max rounded-full group/btn bg-white text-[#0A1128] hover:bg-slate-50 transition-all duration-300 hover:shadow-[0_0_15px_rgba(255,255,255,0.25)] h-9 px-5 text-sm">
-                Learn More
-                <ArrowRight className="w-3.5 h-3.5 ml-1.5 transition-transform duration-300 group-hover/btn:translate-x-1" />
-              </Button>
+
             </div>
           </motion.div>
 
           {/* Right: Service Cards Grid */}
-          <motion.div 
+          <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-50px" }}
@@ -115,7 +112,7 @@ export function CareerRoadmap() {
               >
                 {/* Thin gold accent top bar */}
                 <div className="absolute top-0 left-0 w-full h-[1.5px] bg-gradient-to-r from-transparent via-[#D4AF37]/0 to-transparent group-hover:via-[#D4AF37]/40 transition-all duration-500" />
-                
+
                 <div className="flex items-center justify-between mb-4">
                   <div className="w-10 h-10 md:w-12 md:h-12 rounded-full border border-slate-100 bg-slate-50 flex items-center justify-center text-slate-700 group-hover:border-[#D4AF37]/20 group-hover:text-[#D4AF37] group-hover:bg-[#D4AF37]/5 transition-colors duration-500 shrink-0">
                     <item.icon className="w-5 h-5 md:w-5 md:h-5 stroke-[1.5]" />
@@ -124,7 +121,7 @@ export function CareerRoadmap() {
                     {item.step}
                   </span>
                 </div>
-                
+
                 <h4 className="text-lg font-heading font-bold text-slate-900 mb-1.5 group-hover:text-[#D4AF37] transition-colors duration-500 truncate">
                   {item.title}
                 </h4>
@@ -139,35 +136,8 @@ export function CareerRoadmap() {
           </motion.div>
         </div>
 
-        {/* Section 6: Premium CTA Banner */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
-          className="relative bg-[#0A1128] rounded-[28px] overflow-hidden px-8 py-8 md:py-10 md:px-12 flex flex-col md:flex-row items-center justify-between shadow-xl group max-w-5xl mx-auto"
-        >
-          {/* Subtle Internal Map/Texture */}
-          <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.1)_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none" />
-          
-          <div className="relative z-10 text-center md:text-left mb-6 md:mb-0 max-w-lg">
-            <h3 className="text-2xl md:text-3xl font-heading font-bold text-white mb-2">
-              Ready to Shape Your Global Career?
-            </h3>
-            <p className="text-slate-300 text-xs md:text-sm leading-relaxed">
-              Book your free one-to-one career counselling session today.
-            </p>
-          </div>
-          
-          <div className="relative z-10 shrink-0">
-            {/* Soft gold glow behind button */}
-            <div className="absolute inset-0 bg-[#D4AF37] blur-[24px] opacity-20 group-hover:opacity-40 transition-opacity duration-700" />
-            <Button size="default" className="relative h-12 px-8 rounded-full bg-[#D4AF37] hover:bg-[#C5A028] text-white font-semibold shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 border-none text-sm">
-              Book Free Counselling
-            </Button>
-          </div>
-        </motion.div>
-        
+
+
       </div>
     </section>
   );

@@ -92,14 +92,17 @@ export default function CareerGuidanceClient() {
         ========================================= */}
         <section className="relative h-screen min-h-[800px] flex items-center justify-center overflow-hidden">
           {/* Background Image */}
-          <div 
-            className="absolute inset-0 z-0 scale-105 transform motion-safe:animate-slow-pan"
-            style={{
-              backgroundImage: "url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=85&w=2500')",
-              backgroundSize: "cover",
-              backgroundPosition: "center",
-            }}
-          />
+          <div className="absolute inset-0 z-0 scale-105 transform motion-safe:animate-slow-pan">
+            <Image 
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2500"
+              alt="Career Guidance Hero"
+              fill
+              sizes="100vw"
+              style={{ objectFit: "cover", objectPosition: "center" }}
+              priority={true}
+              quality={80}
+            />
+          </div>
           {/* Premium Gradient Overlay */}
           <div 
             className="absolute inset-0 z-0"
@@ -223,7 +226,7 @@ export default function CareerGuidanceClient() {
                     src={cat.image} 
                     alt={cat.title} 
                     fill
-                    sizes="(max-width: 768px) 100vw, 33vw"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                     className="object-cover transition-transform duration-1000 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-500" />
@@ -429,14 +432,16 @@ export default function CareerGuidanceClient() {
             FINAL CTA
         ========================================= */}
         <section className="relative py-40 overflow-hidden flex items-center justify-center">
-          <div 
-            className="absolute inset-0 z-0 scale-105"
-            style={{
-              backgroundImage: "url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=2500')",
-              backgroundSize: "cover",
-              backgroundPosition: "center",
-            }}
-          />
+          <div className="absolute inset-0 z-0 scale-105">
+            <Image 
+              src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=2500"
+              alt="Career Guidance CTA"
+              fill
+              sizes="100vw"
+              style={{ objectFit: "cover", objectPosition: "center" }}
+              quality={80}
+            />
+          </div>
           <div 
             className="absolute inset-0 z-0 bg-slate-900/80 backdrop-blur-sm"
           />

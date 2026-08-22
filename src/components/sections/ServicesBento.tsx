@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Globe, CreditCard, Building2, Briefcase, FileCheck, Users, ArrowRight } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
 const services = [
   {
@@ -67,17 +68,19 @@ export function ServicesBento() {
       {/* Upper Half: Premium Background Image with Overlay */}
       <div className="relative h-[600px] w-full overflow-hidden">
         {/* Background Image */}
-        <div 
-          className="absolute inset-0 z-0"
-          style={{
-            backgroundImage: "url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=85&w=2000')",
-            backgroundSize: "cover",
-            backgroundPosition: "center 30%",
-          }}
-        />
+        <div className="absolute inset-0 z-0">
+          <Image 
+            src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=2000"
+            alt="Services Background"
+            fill
+            sizes="100vw"
+            style={{ objectFit: "cover", objectPosition: "center 30%" }}
+            quality={80}
+          />
+        </div>
         {/* Elegant Dark/Teal Overlay (60%) for readability and luxury feel */}
-        <div 
-          className="absolute inset-0 z-0" 
+        <div
+          className="absolute inset-0 z-0"
           style={{
             background: "linear-gradient(to bottom, rgba(8,31,61,0.85) 0%, rgba(13,148,136,0.7) 100%)",
             backdropFilter: "blur(2px)",
@@ -96,14 +99,14 @@ export function ServicesBento() {
             <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 shadow-sm mb-8 font-semibold text-xs text-white uppercase tracking-widest">
               What We Do
             </span>
-            
+
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-white mb-6 leading-[1.1] tracking-tight">
               Premium Education <br className="hidden md:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-200 to-emerald-200">
                 Services & Solutions
               </span>
             </h2>
-            
+
             <p className="text-lg text-white/80 max-w-2xl mx-auto leading-relaxed font-medium">
               From choosing the right course to settling in a new country, we provide a complete ecosystem of world-class services for your educational journey.
             </p>
@@ -115,53 +118,42 @@ export function ServicesBento() {
       {/* -mt-48 pulls the grid up so it visibly floats over the background image */}
       <div className="relative z-20 container mx-auto px-6 md:px-8 -mt-32 pb-32">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 max-w-7xl mx-auto auto-rows-fr">
-          
-          {services.map((service, index) => (
-            <Link 
-              key={index}
-              href={service.href}
-              className="flex focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-[1.5rem]"
-            >
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.1 }}
-                transition={{ duration: 0.6, delay: index * 0.1, ease: [0.22, 1, 0.36, 1] }}
-                className={`group flex flex-col w-full h-full bg-white p-8 rounded-[1.5rem] border border-slate-200/60 overflow-hidden relative transition-all duration-500 cursor-pointer ${service.accent}`}
-                style={{
-                  boxShadow: "0 10px 30px rgba(8,31,61,0.06)",
-                }}
-                whileHover={{
-                  y: -8,
-                  transition: { duration: 0.3, ease: [0.22, 1, 0.36, 1] },
-                }}
-              >
-                {/* Icon Container */}
-                <div className="flex items-center gap-4 mb-6 relative z-10">
-                  <div 
-                    className={`shrink-0 w-14 h-14 rounded-[1rem] flex items-center justify-center transition-transform duration-500 group-hover:scale-110 ${service.iconBg}`}
-                  >
-                    <service.icon className={`w-7 h-7 ${service.iconColor}`} strokeWidth={1.75} />
-                  </div>
-                  <h3 className="font-heading font-bold text-xl text-slate-900 tracking-tight group-hover:text-primary transition-colors duration-300">
-                    {service.title}
-                  </h3>
-                </div>
 
-                {/* Description */}
-                <p className="text-slate-500 text-[15px] leading-relaxed relative z-10 flex-1">
-                  {service.description}
-                </p>
-                
-                {/* Action Arrow (Locked to Bottom) */}
-                <div className="mt-8 flex items-center gap-3 relative z-10">
-                  <span className="text-[14px] font-bold text-slate-900 group-hover:text-primary transition-colors duration-300">
-                    Learn More
-                  </span>
-                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-primary transition-all duration-300 -translate-x-2 opacity-0 group-hover:opacity-100 group-hover:translate-x-0" />
+          {services.map((service, index) => (
+
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.1 }}
+              transition={{ duration: 0.6, delay: index * 0.1, ease: [0.22, 1, 0.36, 1] }}
+              className={`group flex flex-col w-full h-full bg-white p-8 rounded-[1.5rem] border border-slate-200/60 overflow-hidden relative transition-all duration-500 cursor-pointer ${service.accent}`}
+              style={{
+                boxShadow: "0 10px 30px rgba(8,31,61,0.06)",
+              }}
+              whileHover={{
+                y: -8,
+                transition: { duration: 0.3, ease: [0.22, 1, 0.36, 1] },
+              }}
+            >
+              {/* Icon Container */}
+              <div className="flex items-center gap-4 mb-6 relative z-10">
+                <div
+                  className={`shrink-0 w-14 h-14 rounded-[1rem] flex items-center justify-center transition-transform duration-500 group-hover:scale-110 ${service.iconBg}`}
+                >
+                  <service.icon className={`w-7 h-7 ${service.iconColor}`} strokeWidth={1.75} />
                 </div>
-              </motion.div>
-            </Link>
+                <h3 className="font-heading font-bold text-xl text-slate-900 tracking-tight group-hover:text-primary transition-colors duration-300">
+                  {service.title}
+                </h3>
+              </div>
+
+              {/* Description */}
+              <p className="text-slate-500 text-[15px] leading-relaxed relative z-10 flex-1">
+                {service.description}
+              </p>
+            </motion.div>
+
           ))}
 
         </div>

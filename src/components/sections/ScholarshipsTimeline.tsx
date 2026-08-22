@@ -70,26 +70,13 @@ export function ScholarshipsTimeline() {
               Don&apos;t let finances hold you back. Our scholarship specialists help you navigate the complex landscape of international financial aid, so you can focus on your future.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 mb-14">
-              <Button
-                className="h-14 px-8 text-base font-semibold rounded-full bg-slate-900 hover:bg-primary text-white shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300"
-              >
-                Evaluate My Profile
-                <ArrowRight className="ml-2.5 w-5 h-5" />
-              </Button>
-              <Button
-                variant="outline"
-                className="h-14 px-8 text-base font-semibold rounded-full border-2 border-slate-200 bg-white text-slate-700 hover:border-primary hover:text-primary hover:bg-primary/5 transition-all duration-300"
-              >
-                Browse Scholarships
-              </Button>
-            </div>
+
 
             {/* Stats */}
             <div className="grid grid-cols-2 gap-6 pt-8 border-t border-slate-100/80">
               {[
-                { value: "$5M+", label: "Scholarships Secured", icon: TrendingUp },
-                { value: "500+", label: "Students Funded", icon: GraduationCap },
+                { icon: TrendingUp, value: "$5M+", label: "Scholarships Secured" },
+                { icon: CheckCircle2, value: "500+", label: "Students Assisted" }
               ].map((stat, i) => (
                 <div key={i} className="flex items-center gap-4">
                   <div className="w-12 h-12 rounded-2xl bg-white border border-slate-100 flex items-center justify-center shadow-sm">

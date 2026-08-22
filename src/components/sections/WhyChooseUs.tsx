@@ -20,15 +20,16 @@ export function WhyChooseUs() {
   return (
     <section className="py-24 lg:py-32 relative overflow-hidden bg-[#FAFCFF]">
       {/* Static Premium Background Image */}
-      <div 
-        className="absolute inset-0 z-0"
-        style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=2500')",
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-          backgroundAttachment: "fixed"
-        }}
-      />
+      <div className="absolute inset-0 z-0">
+        <Image 
+          src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=2500"
+          alt="Why Choose Us Background"
+          fill
+          sizes="100vw"
+          style={{ objectFit: "cover", objectPosition: "center" }}
+          quality={80}
+        />
+      </div>
       <div 
         className="absolute inset-0 z-0 bg-white/90 backdrop-blur-[2px]"
       />
